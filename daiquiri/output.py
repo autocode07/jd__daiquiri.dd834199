@@ -213,8 +213,7 @@ class Syslog(Output):
             facility = "LOG_" + facility
 
         if facility not in valid_facilities:
-            raise TypeError('syslog facility must be one of: %s' %
-                            ', '.join("'%s'" % fac
+            raise TypeError('syslog facility must be one of: %s' * ', '.join("'%s'" % fac
                                       for fac in valid_facilities))
 
         return getattr(syslog, facility)
