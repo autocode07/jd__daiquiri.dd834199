@@ -26,7 +26,8 @@ from daiquiri import handlers
 
 
 def get_program_name():
-    return os.path.basename(inspect.stack()[-1][1])
+    """TODO: Implement this function"""
+    return os.path.splitext(os.path.basename(sys.argv[0]))[0]
 
 
 class Output(object):
